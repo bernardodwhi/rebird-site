@@ -14,7 +14,7 @@ a{color:var(--lime-ink);text-decoration:none;border-bottom:1px solid rgba(58,186
 a:hover{border-color:var(--lime-ink)}
 :focus-visible{outline:3px solid var(--lime);outline-offset:4px;border-radius:4px}
 .wrap{width:min(820px,calc(100% - 40px));margin-inline:auto}
-header.doc{border-bottom:1px solid var(--line);background:rgba(230,224,220,.9);position:sticky;top:0;backdrop-filter:blur(14px);z-index:5}
+header.doc{border-bottom:1px solid var(--line);background:rgba(18,22,27,.9);position:sticky;top:0;backdrop-filter:blur(14px);z-index:5}
 header.doc .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px;flex-wrap:wrap}
 .brand{display:inline-flex;align-items:center;gap:10px;font-size:22px;font-weight:300;letter-spacing:.06em;color:var(--ink);border:0}
 .brand svg{display:none}
